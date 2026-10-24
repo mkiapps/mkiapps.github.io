@@ -1,0 +1,109 @@
+Privacy Policy
+
+Application: Sound Meter: Decibel Alerts
+Package name: com.odnklsacc.soundandnoisemeterapp
+Developer: [Developer Name]
+Effective date: October 24, 2026
+
+1. Introduction
+
+This Privacy Policy explains how Sound Meter: Decibel Alerts ("the App") accesses, uses, and handles information when you use the application.
+
+We respect your privacy and aim to be transparent about the permissions and third-party services used by the App.
+
+2. Microphone Access
+
+The App requires access to your device's microphone to measure ambient sound levels in decibels (dB).
+
+Microphone access is used for measuring environmental sound levels in real time, displaying minimum, average, and maximum sound levels, displaying sound level graphs, and detecting when sound levels exceed or fall below user-defined alert thresholds.
+
+Microphone audio is processed locally on your device for sound measurement.
+
+The App is designed to analyze sound levels, not to record conversations. The App does not intentionally store microphone recordings or transmit microphone audio to the developer's servers.
+
+You can revoke microphone permission at any time through your device's Android settings. Sound measurement features will not function without microphone access.
+
+3. Information Stored on Your Device
+
+The App may store configuration settings locally on your device, including microphone calibration settings, frequency weighting preferences, color theme and screen orientation preferences, sound alert thresholds and conditions, alert playback preferences, and references to user-selected audio files.
+
+These settings are used to preserve your preferences between application sessions.
+
+The App does not require users to create an account to access its main features.
+
+4. User-Selected Audio Files
+
+The App allows you to select an audio file from your device for use as a custom alert sound.
+
+Access to the selected file is used to play the alert according to your preferences.
+
+The App does not intentionally upload user-selected audio files to the developer's servers.
+
+5. Advertising and Third-Party Services
+
+The App uses Google AdMob, provided by Google, to display advertisements.
+
+The Google Mobile Ads SDK may automatically collect and process certain information, including IP addresses, which may be used to estimate approximate location; device identifiers, including advertising identifiers where available; app interactions and advertising-related activity; and diagnostic and performance information.
+
+This information may be used for advertising, measurement, analytics, and fraud prevention.
+
+Google processes this information according to its applicable privacy policies and terms.
+
+For more information, please visit:
+
+https://policies.google.com/privacy
+
+https://developers.google.com/admob/android/privacy/play-data-disclosure
+
+6. Data Sharing
+
+The App does not intentionally transmit microphone audio or user-selected alert sound files to the developer's servers.
+
+Certain device, usage, and diagnostic information may be collected and shared by Google AdMob as described above.
+
+We do not sell microphone recordings or user-selected audio files.
+
+7. Data Security
+
+We take reasonable steps to minimize unnecessary access to personal information.
+
+Application settings are stored locally using Android storage mechanisms.
+
+Information transmitted by the Google Mobile Ads SDK is protected in transit using encryption provided by the SDK.
+
+No method of electronic storage or transmission can be guaranteed to be completely secure.
+
+8. Data Retention and Deletion
+
+Locally stored application preferences generally remain on your device until they are cleared, reset, or removed by uninstalling the App, subject to Android backup and restoration behavior.
+
+You can revoke microphone access through Android settings.
+
+Information processed by third-party advertising services is subject to those providers' retention and deletion practices.
+
+For information about Google's data controls, visit:
+
+https://policies.google.com/privacy
+
+9. Children's Privacy
+
+The App is intended as a general-purpose sound measurement utility and is not specifically designed for children.
+
+The App does not knowingly request personal information directly from children.
+
+If you believe that personal information has been collected or processed inappropriately, please contact us.
+
+10. Changes to This Privacy Policy
+
+We may update this Privacy Policy to reflect changes in the App, applicable laws, or third-party services.
+
+Any updates will be published on this page with a revised effective date.
+
+11. Contact Information
+
+If you have questions or concerns regarding this Privacy Policy, please contact:
+
+Developer: [Developer Name]
+Email: [Contact Email Address]
+
+Last updated: October 24, 2026
