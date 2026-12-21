@@ -1,0 +1,131 @@
+Privacy Policy for Weather Forecast
+Last updated: 21 Dec 2026
+1. Introduction
+Weather Forecast ("the App") is an Android weather application developed by MKI Apps.
+Application package: com.odnklassac.weatherdarks
+We respect your privacy and aim to be transparent about how information is used when you use the App.
+This Privacy Policy explains what information the App accesses, how it is used, which third-party services receive information, and what choices you have.
+By using the App, you can access weather forecasts by searching for a city or choosing to use your device's approximate location.
+2. Location Information
+Weather Forecast provides weather information for locations selected by the user.
+You can use the App without granting location permission by searching for a city manually.
+If you choose Use my location, the App requests permission to access your device's approximate location.
+This information is used to:
+Retrieve weather forecasts for your location.
+Find the name of your location.
+Display weather information relevant to your area.
+The App does not request background location permission and does not continuously track your location.
+When you request weather information, the selected coordinates are sent to Visual Crossing.
+When you use the current-location feature, coordinates may also be sent to OpenWeather to identify the location name.
+Your selected locations and related information may be stored locally so they can be used again when you reopen the App.
+You can deny or revoke location permission at any time through Android Settings. You can still use manual city search.
+Revoking location permission does not automatically delete previously saved locations.
+3. City Search and Weather Services
+The App uses two external services to provide its main functionality.
+Visual Crossing
+Visual Crossing provides:
+Current weather conditions.
+Hourly weather forecasts.
+Daily weather forecasts.
+Weather measurements and descriptions.
+To retrieve weather information, the App sends the selected location coordinates and the requested weather language to Visual Crossing.
+Visual Crossing also receives technical information associated with the network request, such as your IP address.
+OpenWeather
+OpenWeather provides:
+City search.
+Location search suggestions.
+Reverse geocoding to identify location names.
+When you search for a city, your search text is sent to OpenWeather.
+Search requests may be sent as you type, after a short delay.
+When you use your device's current location, its coordinates may be sent to OpenWeather to retrieve the location name.
+OpenWeather may also receive technical information associated with network requests, including your IP address.
+Visual Crossing and OpenWeather process information under their respective privacy policies and applicable terms.
+4. Advertising
+Weather Forecast displays banner advertisements using Google AdMob.
+Google and its advertising partners may collect and process certain information to provide advertising, measure performance, prevent fraud, and operate advertising services.
+Depending on your device, region, consent choices, and applicable settings, this information may include:
+IP address and approximate location derived from it.
+Advertising ID and other device or application identifiers.
+App interactions, such as launches, taps, and advertising views.
+Device and application information.
+Crash logs and performance diagnostics.
+The App disables automatic collection of Android approximate-location permission data by the Google Mobile Ads SDK.
+However, Google may still estimate an approximate location from your IP address.
+Advertising data may be processed or shared by Google and its advertising partners according to their policies and applicable privacy requirements.
+5. Advertising Consent and Privacy Choices
+Weather Forecast uses Google's User Messaging Platform (UMP) to manage advertising privacy choices where required.
+Depending on your region, you may be asked to review and select advertising consent options.
+Where applicable, you can review or change these choices using:
+Settings → Privacy options
+The availability of this option depends on the privacy requirements applicable to your device and region.
+Your advertising choices are managed through Google's consent system.
+Declining personalized advertising does not necessarily remove advertisements or prevent all data processing required to operate advertising services.
+Location permission and advertising consent are separate choices.
+You can also manage your device's advertising identifier through Android Settings.
+6. Information Stored on Your Device
+The App stores certain information locally to remember your preferences and improve usability.
+This may include:
+Selected weather location.
+Favorite locations.
+Recent locations.
+Location names and coordinates.
+Appearance and theme preferences.
+Measurement units.
+Date and time display preferences.
+Forecast display preferences.
+Application prompts and related settings.
+Weather forecasts and search results may be temporarily cached in memory to reduce unnecessary network requests.
+The App uses a ten-minute freshness interval for weather data held in its in-memory cache.
+This interval controls when cached weather data is considered fresh. It is not a guarantee that all information is deleted after ten minutes.
+Android backup and device-transfer features may preserve or restore some locally stored application preferences and saved locations, depending on your device settings.
+7. Data Sharing
+The App communicates with third-party services to provide weather forecasts, location search, advertising, and privacy choices.
+Information may be transmitted to:
+Visual Crossing: Selected coordinates and requested weather language for weather forecasts.
+OpenWeather: City search text and coordinates used for geocoding.
+Google and applicable advertising partners: Information used for advertising, measurement, fraud prevention, and privacy consent management.
+The App does not require you to create an account.
+The developer does not operate a separate user-account database or a dedicated analytics server for this App.
+Third-party providers may process or retain information according to their own policies and applicable agreements.
+8. Data Security
+The App uses HTTPS connections when communicating directly with Visual Crossing and OpenWeather.
+Google advertising services also use security measures, including encrypted network communications, to protect information transmitted through their SDKs.
+However, no method of electronic transmission or storage can guarantee complete security.
+Third-party providers are responsible for their own systems and data-processing practices.
+9. Data Retention and Deletion
+The App stores preferences and saved locations locally until they are changed, removed, or the App's local data is cleared.
+You can:
+Remove saved favorite locations.
+Clear recent locations.
+Change the selected weather location.
+Revoke location permission in Android Settings.
+Clear the App's stored data through Android Settings.
+Uninstall the App.
+Clearing the App's storage removes locally stored application information from that installation.
+Uninstalling the App removes its locally stored data from the device, subject to Android backup and restoration behavior.
+The App does not provide user accounts that require account deletion.
+Information previously transmitted to Visual Crossing, OpenWeather, Google, or advertising partners may remain subject to those providers' retention and deletion policies.
+Removing data from the App does not automatically delete information already held by third-party providers.
+For questions about privacy or data deletion, contact us using the information below.
+10. Children's Privacy
+Weather Forecast is a general-purpose weather application.
+Advertising and privacy protections are configured according to applicable requirements and the intended audience declared in Google Play.
+11. Third-Party Privacy Policies
+The App uses the following services:
+Visual Crossing — Weather forecast data.
+OpenWeather — City search and geocoding.
+Google AdMob — Advertising.
+Google User Messaging Platform — Advertising privacy choices.
+These services may collect and process information under their respective privacy policies.
+Users are encouraged to review the privacy information provided by these services.
+12. Changes to This Privacy Policy
+We may update this Privacy Policy when the App's features, third-party services, or applicable requirements change.
+The updated version will be published at the same Privacy Policy location.
+The date at the top of this document will indicate when the policy was last updated.
+13. Contact Us
+If you have questions about this Privacy Policy, privacy choices, or information associated with the App, please contact:
+Developer: MKI Apps
+Email: odnklsacc@gmail.com
+Application: Weather Forecast
+Package: com.odnklassac.weatherdarks
+
